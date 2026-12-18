@@ -2,4 +2,4 @@
 
 Zhijian Qiao, Xinjiang Wang, Jiajie Chen, Haoming Huang, Meng Li, Chih-Chung Chou, Jing Wang, and Shaojie Shen
 
-Code will be released here.
+The official implementation is available at **[ZYT-AIM/MeRoPE](https://github.com/ZYT-AIM/MeRoPE)**.
